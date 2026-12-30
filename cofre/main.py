@@ -21,7 +21,7 @@ typer.rich_utils.STYLE_COMMANDS_TABLE_FIRST_COLUMN = "bold red"
 
 PASTA = Path(os.environ.get("COFRE_DIR", Path.home() / ".cofre"))
 COFRE = PASTA / "cofre.json"
-CABECALHO = b"cofre-v1"  # autenticado junto com os dados
+CABECALHO = b"cofre-v1"  
 MINIMO_MESTRA = 12
 
 app = typer.Typer(help="Cofre de senhas no terminal.", no_args_is_help=True,
@@ -98,7 +98,7 @@ def pedir_senha_registro() -> str:
 
 
 def area_de_transferencia(texto: str):
-    if shutil.which("powershell.exe"):  # WSL: usa a área de transferência do Windows
+    if shutil.which("powershell.exe"):  
         script = ("$b=[Console]::In.ReadToEnd().Trim();"
                   "if($b){Set-Clipboard -Value ([Text.Encoding]::UTF8.GetString("
                   "[Convert]::FromBase64String($b)))}else{Set-Clipboard -Value $null}")

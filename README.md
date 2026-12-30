@@ -32,4 +32,3 @@ cofre help
 
 - Os backups em `~/.cofre/backups` somem se o WSL for apagado. Guarde uma cópia fora dele.
 - O histórico da área de transferência do Windows (Win+V) pode guardar a senha copiada mesmo após a limpeza. Desative-o se for usar `copy`.
-- É um projeto de estudo, sem auditoria de segurança.
